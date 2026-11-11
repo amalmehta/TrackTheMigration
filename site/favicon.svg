@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Track the Migration: a bird's flight path arcing over the globe -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FDF6E3"/>
+      <stop offset="1" stop-color="#F2DDB4"/>
+    </linearGradient>
+    <linearGradient id="globe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E4F1EE"/>
+      <stop offset="1" stop-color="#C6E0DC"/>
+    </linearGradient>
+    <clipPath id="g"><circle cx="512" cy="590" r="230"/></clipPath>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+  <circle cx="512" cy="590" r="230" fill="url(#globe)"/>
+  <g clip-path="url(#g)" fill="none" stroke="#7FB2B0" stroke-width="14">
+    <ellipse cx="512" cy="590" rx="105" ry="230"/>
+    <line x1="512" y1="350" x2="512" y2="830"/>
+    <line x1="270" y1="590" x2="754" y2="590"/>
+    <path d="M300 475 Q512 515 724 475"/>
+    <path d="M300 705 Q512 665 724 705"/>
+  </g>
+  <circle cx="512" cy="590" r="230" fill="none" stroke="#3D7C80" stroke-width="22"/>
+  <!-- the flight path -->
+  <path d="M250 560 C 280 340, 480 230, 680 290" fill="none" stroke="#2F6A70" stroke-width="26" stroke-linecap="round" stroke-dasharray="2 48"/>
+  <circle cx="250" cy="560" r="20" fill="#2F6A70"/>
+  <!-- the bird -->
+  <path d="M682 290 Q724 226 776 290 Q828 226 870 290 Q826 262 776 322 Q726 262 682 290 Z" fill="#E07B39"/>
+</svg>
