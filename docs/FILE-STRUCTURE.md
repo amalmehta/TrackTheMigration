@@ -3,7 +3,6 @@
 ```
 TrackTheMigration/
 ├── README.md                  At-a-glance: what it is, screenshots, links
-├── TrackTheMigration.md       The project brief, assumptions and changelog
 ├── package.json               npm scripts: fetch, assets, test, smoke, serve (no dependencies)
 ├── .gitignore                 Ignores data/raw/, node_modules, .claude/
 ├── .github/workflows/

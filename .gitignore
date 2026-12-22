@@ -3,3 +3,6 @@ data/raw/
 node_modules/
 .DS_Store
 .claude/
+
+# Build notes, kept local
+/TrackTheMigration.md
